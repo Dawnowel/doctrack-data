@@ -1,0 +1,5 @@
+{
+  "countries":           {"version": 1},
+  "iata_codes":          {"version": 1},
+  "passport_visa_guide": {"version": 1}
+}
